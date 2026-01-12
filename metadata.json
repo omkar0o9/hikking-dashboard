@@ -1,0 +1,7 @@
+{
+  "name": "TrailPulse",
+  "description": "A premium hiking and trail exploration app featuring AI-powered guides, glassmorphism design, and real-time navigation tools.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
